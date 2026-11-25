@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 120 rated games (79 blitz, 5 classical, 36 rapid), 2026-10-10 to 2026-11-22",
+ "source": "Lichess games of abustrup: 122 rated games (81 blitz, 5 classical, 36 rapid), 2026-10-10 to 2026-11-24",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -133,12 +133,14 @@
   "NgLbiasf",
   "Pd0HeKBg",
   "Osiz2LPT",
-  "36o6cbGh"
+  "36o6cbGh",
+  "G8aBwW3Z",
+  "0U8s3ryy"
  ],
  "counts": {
-  "own": 262,
-  "held": 378,
-  "quiet": 87
+  "own": 268,
+  "held": 386,
+  "quiet": 89
  },
  "excluded": [
   {
@@ -653,6 +655,16 @@
    "reasons": [
     "already lost: his win% before the move was 7.3 (below 10)",
     "not a \"Learn from your mistakes\" move: win% swing 6.1 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "held:G8aBwW3Z:62",
+   "kind": "held",
+   "judgment": "Inaccuracy",
+   "lichessJudgment": null,
+   "category": "hung_piece",
+   "reasons": [
+    "the card search (1M nodes) finds the game move unsafe: its line gives away 2 points of material"
    ]
   }
  ],
@@ -1281,24 +1293,34 @@
    "id": "quiet:36o6cbGh:11",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:G8aBwW3Z:54",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:0U8s3ryy:43",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 378,
-   "moves": 13558,
-   "within4": 890,
-   "safeOnly": 475,
-   "wrong": 12193,
-   "wrongMaterial": 10525
+   "cards": 386,
+   "moves": 13878,
+   "within4": 916,
+   "safeOnly": 487,
+   "wrong": 12475,
+   "wrongMaterial": 10795
   },
   "quiet": {
-   "cards": 87,
-   "moves": 3050,
-   "within4": 1386,
+   "cards": 89,
+   "moves": 3117,
+   "within4": 1438,
    "safeOnly": 827,
-   "wrong": 837,
-   "wrongMaterial": 685
+   "wrong": 852,
+   "wrongMaterial": 700
   }
  },
  "checks": {
