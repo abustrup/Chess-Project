@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 128 rated games (85 blitz, 6 classical, 37 rapid), 2026-10-10 to 2026-11-29",
+ "source": "Lichess games of abustrup: 129 rated games (85 blitz, 6 classical, 38 rapid), 2026-10-10 to 2026-11-29",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -141,12 +141,13 @@
   "wlfmnxWW",
   "oBqkbcqZ",
   "3OiSLWzI",
-  "asbMUTBu"
+  "asbMUTBu",
+  "0N80LAd6"
  ],
  "counts": {
-  "own": 282,
-  "held": 397,
-  "quiet": 94
+  "own": 284,
+  "held": 402,
+  "quiet": 95
  },
  "excluded": [
   {
@@ -1356,24 +1357,29 @@
    "id": "quiet:asbMUTBu:12",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:0N80LAd6:50",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 397,
-   "moves": 14326,
-   "within4": 950,
-   "safeOnly": 516,
-   "wrong": 12860,
-   "wrongMaterial": 11165
+   "cards": 402,
+   "moves": 14482,
+   "within4": 960,
+   "safeOnly": 520,
+   "wrong": 13002,
+   "wrongMaterial": 11280
   },
   "quiet": {
-   "cards": 94,
-   "moves": 3332,
-   "within4": 1512,
+   "cards": 95,
+   "moves": 3367,
+   "within4": 1543,
    "safeOnly": 895,
-   "wrong": 925,
-   "wrongMaterial": 758
+   "wrong": 929,
+   "wrongMaterial": 762
   }
  },
  "checks": {
