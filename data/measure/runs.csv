@@ -47,3 +47,4 @@ run_at,as_of,event,run_id,eligible_games,new_games,new_export_games,U,phase,inst
 2026-11-28T13:20:47Z,2026-11-28T13:20:43Z,schedule,46149059879,6,0,0,40,warm-up,passed,Stockfish 19,,
 2026-11-29T13:37:51Z,2026-11-29T13:37:28Z,schedule,46268349563,7,1,6,40,warm-up,passed,Stockfish 19,,
 2026-11-30T15:52:36Z,2026-11-30T15:52:01Z,schedule,46455006155,8,1,1,40,warm-up,passed,Stockfish 19,,
+2026-12-01T22:55:51Z,2026-12-01T22:55:17Z,schedule,46764523165,9,1,5,40,warm-up,passed,Stockfish 19,,

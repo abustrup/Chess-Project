@@ -7,3 +7,4 @@ seq,game_id,created_at_ms,colour,my_rating,my_rating_diff,my_provisional,opp_rat
 6,FFLvKKzz,1794657425736,white,1453,-13,False,1452,0.0,resign,58,29,4,0,4,5,1,23,3,0,0,1,29,2,True,3,Stockfish 19,250000,prereg-measure-2
 7,3OiSLWzI,1795951931765,white,1431,12,False,1434,1.0,resign,53,27,2,0,2,4,1,22,1,10,1,1,26,2,True,2,Stockfish 19,250000,prereg-measure-2
 8,0N80LAd6,1795982074295,black,1443,-11,False,1455,0.0,resign,61,30,2,1,1,6,1,19,1,9,0,5,31,2,False,,Stockfish 19,250000,prereg-measure-2
+9,CqxHPln7,1796060149723,white,1432,-9,False,1539,0.0,mate,66,33,3,2,1,5,1,24,2,0,0,4,33,3,False,,Stockfish 19,250000,prereg-measure-2
