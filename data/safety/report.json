@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 139 rated games (93 blitz, 7 classical, 39 rapid), 2026-10-10 to 2026-12-07",
+ "source": "Lichess games of abustrup: 149 rated games (103 blitz, 7 classical, 39 rapid), 2026-10-10 to 2026-12-09",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -152,12 +152,22 @@
   "AbWufDeo",
   "adPD7KtT",
   "egZsl2XY",
-  "PDDAgn5y"
+  "PDDAgn5y",
+  "zItDbjKs",
+  "Eqh3VceN",
+  "JZrH8kS3",
+  "C3yFZhH3",
+  "1ziEpENw",
+  "4x1ETVDd",
+  "9tXzw0q5",
+  "4gWhQNYj",
+  "RUElAmWj",
+  "ouXosrY5"
  ],
  "counts": {
-  "own": 310,
-  "held": 431,
-  "quiet": 103
+  "own": 334,
+  "held": 462,
+  "quiet": 110
  },
  "excluded": [
   {
@@ -759,6 +769,36 @@
    "reasons": [
     "already lost: his win% before the move was 6.2 (below 10)",
     "not a \"Learn from your mistakes\" move: win% swing 5.6 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:C3yFZhH3:58",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "missed_own_tactic",
+   "reasons": [
+    "not a \"Learn from your mistakes\" move: win% swing 1.9 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:9tXzw0q5:43",
+   "kind": "own",
+   "judgment": "Inaccuracy",
+   "lichessJudgment": "Mistake",
+   "category": "missed_short_mate",
+   "reasons": [
+    "the card search (1M nodes, MultiPV 5) puts the game move within 4 points of the best (97.54 vs 99.94)"
+   ]
+  },
+  {
+   "id": "own:RUElAmWj:87",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "hung_piece",
+   "reasons": [
+    "not a \"Learn from your mistakes\" move: win% swing 5.9 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
    ]
   }
  ],
@@ -1477,24 +1517,64 @@
    "id": "quiet:PDDAgn5y:17",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:Eqh3VceN:44",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:C3yFZhH3:64",
+   "taken": false,
+   "why": "he had a forced mate"
+  },
+  {
+   "id": "quiet:C3yFZhH3:46",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:1ziEpENw:15",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:4x1ETVDd:16",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:9tXzw0q5:55",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:RUElAmWj:91",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:ouXosrY5:33",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 431,
-   "moves": 15613,
-   "within4": 1059,
-   "safeOnly": 566,
-   "wrong": 13988,
-   "wrongMaterial": 12223
+   "cards": 462,
+   "moves": 16760,
+   "within4": 1130,
+   "safeOnly": 634,
+   "wrong": 14996,
+   "wrongMaterial": 13094
   },
   "quiet": {
-   "cards": 103,
-   "moves": 3646,
-   "within4": 1679,
-   "safeOnly": 955,
-   "wrong": 1012,
-   "wrongMaterial": 831
+   "cards": 110,
+   "moves": 3854,
+   "within4": 1810,
+   "safeOnly": 999,
+   "wrong": 1045,
+   "wrongMaterial": 858
   }
  },
  "checks": {
