@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 152 rated games (105 blitz, 7 classical, 40 rapid), 2026-10-10 to 2026-12-10",
+ "source": "Lichess games of abustrup: 155 rated games (107 blitz, 7 classical, 41 rapid), 2026-10-10 to 2026-12-13",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -165,12 +165,15 @@
   "ouXosrY5",
   "oGjtpjCo",
   "GPEi12Bp",
-  "wt4Iw5Z7"
+  "wt4Iw5Z7",
+  "fhC2paey",
+  "pwSECSek",
+  "Uch2xZvM"
  ],
  "counts": {
-  "own": 339,
-  "held": 471,
-  "quiet": 113
+  "own": 352,
+  "held": 489,
+  "quiet": 115
  },
  "excluded": [
   {
@@ -813,6 +816,17 @@
    "reasons": [
     "already lost: his win% before the move was 3.4 (below 10)",
     "not a \"Learn from your mistakes\" move: win% swing 3.3 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:fhC2paey:52",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "allowed_short_mate",
+   "reasons": [
+    "already lost: his win% before the move was 6.1 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 6.0 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
    ]
   }
  ],
@@ -1586,24 +1600,34 @@
    "id": "quiet:wt4Iw5Z7:17",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:fhC2paey:14",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:pwSECSek:55",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 471,
-   "moves": 17064,
-   "within4": 1141,
-   "safeOnly": 651,
-   "wrong": 15272,
-   "wrongMaterial": 13337
+   "cards": 489,
+   "moves": 17723,
+   "within4": 1172,
+   "safeOnly": 686,
+   "wrong": 15865,
+   "wrongMaterial": 13862
   },
   "quiet": {
-   "cards": 113,
-   "moves": 3945,
-   "within4": 1849,
-   "safeOnly": 1024,
-   "wrong": 1072,
-   "wrongMaterial": 881
+   "cards": 115,
+   "moves": 4001,
+   "within4": 1877,
+   "safeOnly": 1037,
+   "wrong": 1087,
+   "wrongMaterial": 894
   }
  },
  "checks": {
