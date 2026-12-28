@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 156 rated games (108 blitz, 7 classical, 41 rapid), 2026-10-10 to 2026-12-20",
+ "source": "Lichess games of abustrup: 164 rated games (116 blitz, 7 classical, 41 rapid), 2026-10-10 to 2026-12-28",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -169,12 +169,20 @@
   "fhC2paey",
   "pwSECSek",
   "Uch2xZvM",
-  "fDRTgbAJ"
+  "fDRTgbAJ",
+  "EDYrXblm",
+  "LhKi2WDu",
+  "P6bRkDMi",
+  "H10ssmRP",
+  "hanN01j6",
+  "39HYYkFH",
+  "6Hb1bEhz",
+  "3Sgmclll"
  ],
  "counts": {
-  "own": 353,
-  "held": 494,
-  "quiet": 116
+  "own": 377,
+  "held": 531,
+  "quiet": 124
  },
  "excluded": [
   {
@@ -828,6 +836,39 @@
    "reasons": [
     "already lost: his win% before the move was 6.1 (below 10)",
     "not a \"Learn from your mistakes\" move: win% swing 6.0 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:H10ssmRP:37",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "allowed_short_mate",
+   "reasons": [
+    "already lost: his win% before the move was 4.4 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 4.2 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:hanN01j6:40",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "hung_piece",
+   "reasons": [
+    "already lost: his win% before the move was 2.5 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 2.0 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:6Hb1bEhz:54",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "allowed_short_mate",
+   "reasons": [
+    "already lost: his win% before the move was 4.8 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 4.7 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
    ]
   }
  ],
@@ -1616,24 +1657,64 @@
    "id": "quiet:fDRTgbAJ:63",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:EDYrXblm:32",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:LhKi2WDu:77",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:P6bRkDMi:22",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:H10ssmRP:11",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:hanN01j6:34",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:39HYYkFH:17",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:6Hb1bEhz:48",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:3Sgmclll:63",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 494,
-   "moves": 17913,
-   "within4": 1202,
-   "safeOnly": 693,
-   "wrong": 16018,
-   "wrongMaterial": 14004
+   "cards": 531,
+   "moves": 19272,
+   "within4": 1288,
+   "safeOnly": 733,
+   "wrong": 17251,
+   "wrongMaterial": 15085
   },
   "quiet": {
-   "cards": 116,
-   "moves": 4025,
-   "within4": 1895,
-   "safeOnly": 1037,
-   "wrong": 1093,
-   "wrongMaterial": 900
+   "cards": 124,
+   "moves": 4271,
+   "within4": 2054,
+   "safeOnly": 1070,
+   "wrong": 1147,
+   "wrongMaterial": 950
   }
  },
  "checks": {
