@@ -12,7 +12,7 @@
   "lineNodes": 250000,
   "extendNodes": 250000
  },
- "source": "Lichess games of abustrup: 164 rated games (116 blitz, 7 classical, 41 rapid), 2026-10-10 to 2026-12-28",
+ "source": "Lichess games of abustrup: 171 rated games (120 blitz, 7 classical, 44 rapid), 2026-10-10 to 2026-12-29",
  "games": [
   "bdOFlcdq",
   "uUCQ83zH",
@@ -177,12 +177,19 @@
   "hanN01j6",
   "39HYYkFH",
   "6Hb1bEhz",
-  "3Sgmclll"
+  "3Sgmclll",
+  "5ZhWGLzc",
+  "PiwxfTjj",
+  "ymQTiKCi",
+  "SN0OUPmD",
+  "zVmy0Dzj",
+  "9RtR3za7",
+  "1xZm9xd6"
  ],
  "counts": {
-  "own": 377,
-  "held": 531,
-  "quiet": 124
+  "own": 390,
+  "held": 549,
+  "quiet": 128
  },
  "excluded": [
   {
@@ -869,6 +876,28 @@
    "reasons": [
     "already lost: his win% before the move was 4.8 (below 10)",
     "not a \"Learn from your mistakes\" move: win% swing 4.7 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:5ZhWGLzc:35",
+   "kind": "own",
+   "judgment": "Mistake",
+   "lichessJudgment": null,
+   "category": "allowed_short_mate",
+   "reasons": [
+    "already lost: his win% before the move was 2.5 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 2.5 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
+   ]
+  },
+  {
+   "id": "own:PiwxfTjj:38",
+   "kind": "own",
+   "judgment": "Blunder",
+   "lichessJudgment": "Blunder",
+   "category": "allowed_short_mate",
+   "reasons": [
+    "already lost: his win% before the move was 9.1 (below 10)",
+    "not a \"Learn from your mistakes\" move: win% swing 9.0 points on the +-1000 scale (needs more than 10, or a lost mate in 3 or fewer)"
    ]
   }
  ],
@@ -1697,24 +1726,54 @@
    "id": "quiet:3Sgmclll:63",
    "taken": true,
    "why": null
+  },
+  {
+   "id": "quiet:PiwxfTjj:62",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:SN0OUPmD:25",
+   "taken": false,
+   "why": "his move is more than 4 points below the best in the card search"
+  },
+  {
+   "id": "quiet:SN0OUPmD:19",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:9RtR3za7:72",
+   "taken": true,
+   "why": null
+  },
+  {
+   "id": "quiet:1xZm9xd6:11",
+   "taken": false,
+   "why": "his move is more than 4 points below the best in the card search"
+  },
+  {
+   "id": "quiet:1xZm9xd6:15",
+   "taken": true,
+   "why": null
   }
  ],
  "safetyRule": {
   "held": {
-   "cards": 531,
-   "moves": 19272,
-   "within4": 1288,
-   "safeOnly": 733,
-   "wrong": 17251,
-   "wrongMaterial": 15085
+   "cards": 549,
+   "moves": 19906,
+   "within4": 1319,
+   "safeOnly": 767,
+   "wrong": 17820,
+   "wrongMaterial": 15582
   },
   "quiet": {
-   "cards": 124,
-   "moves": 4271,
-   "within4": 2054,
-   "safeOnly": 1070,
-   "wrong": 1147,
-   "wrongMaterial": 950
+   "cards": 128,
+   "moves": 4387,
+   "within4": 2102,
+   "safeOnly": 1102,
+   "wrong": 1183,
+   "wrongMaterial": 972
   }
  },
  "checks": {
