@@ -78,3 +78,4 @@ run_at,as_of,event,run_id,eligible_games,new_games,new_export_games,U,phase,inst
 2026-12-30T12:02:18Z,2026-12-30T12:02:13Z,schedule,52745683928,14,0,0,40,baseline,passed,Stockfish 19,,
 2026-12-31T12:32:52Z,2026-12-31T12:32:47Z,schedule,52965138067,14,0,0,40,baseline,passed,Stockfish 19,,
 2027-01-01T12:59:59Z,2027-01-01T12:59:54Z,schedule,53141792567,14,0,1,40,baseline,passed,Stockfish 19,,
+2027-01-02T11:39:44Z,2027-01-02T11:38:52Z,schedule,53292002534,18,4,6,40,baseline,passed,Stockfish 19,,

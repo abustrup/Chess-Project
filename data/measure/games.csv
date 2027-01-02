@@ -13,3 +13,7 @@ seq,game_id,created_at_ms,colour,my_rating,my_rating_diff,my_provisional,opp_rat
 12,zVmy0Dzj,1798543217999,black,1424,13,False,1384,1.0,timeout,2,1,0,0,0,0,0,1,0,0,0,0,1,0,False,,Stockfish 19,250000,prereg-measure-2
 13,9RtR3za7,1798543430668,black,1437,-14,False,1399,0.0,mate,107,53,9,3,4,10,2,40,7,2,2,3,54,8,False,,Stockfish 19,250000,prereg-measure-2
 14,1xZm9xd6,1798544714890,white,1423,-13,False,1461,0.0,timeout,20,10,0,0,2,0,0,9,0,0,0,1,10,1,False,,Stockfish 19,250000,prereg-measure-2
+15,0ZoG3XhG,1798822207692,black,1410,12,False,1428,1.0,resign,49,24,1,0,2,2,1,22,0,18,0,0,25,2,True,1,Stockfish 19,250000,prereg-measure-2
+16,ieasR1gf,1798825086776,black,1422,13,False,1406,1.0,mate,146,73,4,4,3,7,1,63,3,49,3,3,73,5,False,,Stockfish 19,250000,prereg-measure-2
+17,mFdseFmu,1798826471523,white,1435,12,False,1408,1.0,mate,103,52,0,0,2,3,0,48,0,37,0,1,51,1,True,0,Stockfish 19,250000,prereg-measure-2
+18,qgNp4Of5,1798885895633,black,1447,-12,False,1440,0.0,mate,117,58,2,0,3,7,2,46,0,0,0,5,59,1,False,,Stockfish 19,250000,prereg-measure-2
